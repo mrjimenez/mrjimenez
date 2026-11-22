@@ -49,11 +49,11 @@
 ### :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#125795](https://github.com/zephyrproject-rtos/zephyr/pull/125795) in [zephyrproject-rtos/zephyr](https://github.com/zephyrproject-rtos/zephyr)
-2. 💪 Opened PR [#125784](https://github.com/zephyrproject-rtos/zephyr/pull/125784) in [zephyrproject-rtos/zephyr](https://github.com/zephyrproject-rtos/zephyr)
-3. 💪 Opened PR [#125697](https://github.com/zephyrproject-rtos/zephyr/pull/125697) in [zephyrproject-rtos/zephyr](https://github.com/zephyrproject-rtos/zephyr)
-4. ❌ Closed PR [#37](https://github.com/zephyrproject-rtos/hal_infineon/pull/37) in [zephyrproject-rtos/hal_infineon](https://github.com/zephyrproject-rtos/hal_infineon)
-5. 🗣 Commented on [#37](https://github.com/zephyrproject-rtos/hal_infineon/pull/37#issuecomment-6840365572) in [zephyrproject-rtos/hal_infineon](https://github.com/zephyrproject-rtos/hal_infineon)
+1. 🎉 Merged PR [#695](https://github.com/pupnp/pupnp/pull/695) in [pupnp/pupnp](https://github.com/pupnp/pupnp)
+2. 🎉 Merged PR [#694](https://github.com/pupnp/pupnp/pull/694) in [pupnp/pupnp](https://github.com/pupnp/pupnp)
+3. 💪 Opened PR [#695](https://github.com/pupnp/pupnp/pull/695) in [pupnp/pupnp](https://github.com/pupnp/pupnp)
+4. 💪 Opened PR [#694](https://github.com/pupnp/pupnp/pull/694) in [pupnp/pupnp](https://github.com/pupnp/pupnp)
+5. 🎉 Merged PR [#693](https://github.com/pupnp/pupnp/pull/693) in [pupnp/pupnp](https://github.com/pupnp/pupnp)
 <!--END_SECTION:activity-->
 
 ---
