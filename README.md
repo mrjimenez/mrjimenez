@@ -49,11 +49,11 @@
 ### :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#699](https://github.com/pupnp/pupnp/pull/699) in [pupnp/pupnp](https://github.com/pupnp/pupnp)
-2. 💪 Opened PR [#699](https://github.com/pupnp/pupnp/pull/699) in [pupnp/pupnp](https://github.com/pupnp/pupnp)
-3. 🎉 Merged PR [#698](https://github.com/pupnp/pupnp/pull/698) in [pupnp/pupnp](https://github.com/pupnp/pupnp)
-4. 💪 Opened PR [#698](https://github.com/pupnp/pupnp/pull/698) in [pupnp/pupnp](https://github.com/pupnp/pupnp)
-5. 🗣 Commented on [#347](https://github.com/STMicroelectronics/STM32CubeH7/issues/347#issuecomment-7132331763) in [STMicroelectronics/STM32CubeH7](https://github.com/STMicroelectronics/STM32CubeH7)
+1. 💪 Opened PR [#128353](https://github.com/zephyrproject-rtos/zephyr/pull/128353) in [zephyrproject-rtos/zephyr](https://github.com/zephyrproject-rtos/zephyr)
+2. 🎉 Merged PR [#709](https://github.com/pupnp/pupnp/pull/709) in [pupnp/pupnp](https://github.com/pupnp/pupnp)
+3. 💪 Opened PR [#709](https://github.com/pupnp/pupnp/pull/709) in [pupnp/pupnp](https://github.com/pupnp/pupnp)
+4. 🎉 Merged PR [#707](https://github.com/pupnp/pupnp/pull/707) in [pupnp/pupnp](https://github.com/pupnp/pupnp)
+5. 🎉 Merged PR [#706](https://github.com/pupnp/pupnp/pull/706) in [pupnp/pupnp](https://github.com/pupnp/pupnp)
 <!--END_SECTION:activity-->
 
 ---
