@@ -49,11 +49,11 @@
 ### :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#128353](https://github.com/zephyrproject-rtos/zephyr/pull/128353) in [zephyrproject-rtos/zephyr](https://github.com/zephyrproject-rtos/zephyr)
-2. 🎉 Merged PR [#709](https://github.com/pupnp/pupnp/pull/709) in [pupnp/pupnp](https://github.com/pupnp/pupnp)
-3. 💪 Opened PR [#709](https://github.com/pupnp/pupnp/pull/709) in [pupnp/pupnp](https://github.com/pupnp/pupnp)
-4. 🎉 Merged PR [#707](https://github.com/pupnp/pupnp/pull/707) in [pupnp/pupnp](https://github.com/pupnp/pupnp)
-5. 🎉 Merged PR [#706](https://github.com/pupnp/pupnp/pull/706) in [pupnp/pupnp](https://github.com/pupnp/pupnp)
+1. 🎉 Merged PR [#2852](https://github.com/amule-org/amule/pull/2852) in [amule-org/amule](https://github.com/amule-org/amule)
+2. 🗣 Commented on [#2852](https://github.com/amule-org/amule/pull/2852#issuecomment-7654653082) in [amule-org/amule](https://github.com/amule-org/amule)
+3. 💪 Opened PR [#2852](https://github.com/amule-org/amule/pull/2852) in [amule-org/amule](https://github.com/amule-org/amule)
+4. 🎉 Merged PR [#729](https://github.com/pupnp/pupnp/pull/729) in [pupnp/pupnp](https://github.com/pupnp/pupnp)
+5. 🎉 Merged PR [#730](https://github.com/pupnp/pupnp/pull/730) in [pupnp/pupnp](https://github.com/pupnp/pupnp)
 <!--END_SECTION:activity-->
 
 ---
