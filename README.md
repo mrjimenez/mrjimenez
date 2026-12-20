@@ -49,11 +49,11 @@
 ### :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#2852](https://github.com/amule-org/amule/pull/2852) in [amule-org/amule](https://github.com/amule-org/amule)
-2. 🗣 Commented on [#2852](https://github.com/amule-org/amule/pull/2852#issuecomment-7654653082) in [amule-org/amule](https://github.com/amule-org/amule)
-3. 💪 Opened PR [#2852](https://github.com/amule-org/amule/pull/2852) in [amule-org/amule](https://github.com/amule-org/amule)
-4. 🎉 Merged PR [#729](https://github.com/pupnp/pupnp/pull/729) in [pupnp/pupnp](https://github.com/pupnp/pupnp)
-5. 🎉 Merged PR [#730](https://github.com/pupnp/pupnp/pull/730) in [pupnp/pupnp](https://github.com/pupnp/pupnp)
+1. 💪 Opened PR [#742](https://github.com/pupnp/pupnp/pull/742) in [pupnp/pupnp](https://github.com/pupnp/pupnp)
+2. 🎉 Merged PR [#735](https://github.com/pupnp/pupnp/pull/735) in [pupnp/pupnp](https://github.com/pupnp/pupnp)
+3. 🎉 Merged PR [#739](https://github.com/pupnp/pupnp/pull/739) in [pupnp/pupnp](https://github.com/pupnp/pupnp)
+4. 💪 Opened PR [#739](https://github.com/pupnp/pupnp/pull/739) in [pupnp/pupnp](https://github.com/pupnp/pupnp)
+5. 🎉 Merged PR [#736](https://github.com/pupnp/pupnp/pull/736) in [pupnp/pupnp](https://github.com/pupnp/pupnp)
 <!--END_SECTION:activity-->
 
 ---
